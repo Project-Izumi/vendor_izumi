@@ -1,0 +1,12 @@
+default_wallpaper.png is a portrait crop of existing Lucky Star artwork:
+https://wall.alphacoders.com/big.php?i=733940
+https://images.alphacoders.com/733/733940.png
+
+Original: 1920x1200 PNG, discovered on the source site by RyuZU2.
+Artist not named by the source; uploader/discoverer is not asserted as author.
+Adaptation: right-aligned crop and resample to 720x1280 for d2vzw.
+No generated art. No characters or background were redrawn.
+
+Artwork is separate from the software Apache/GPL licenses; original rights
+remain with their respective holders. The source labels private/personal use.
+Included at the project owner's express request for bundled Lucky Star artwork.
