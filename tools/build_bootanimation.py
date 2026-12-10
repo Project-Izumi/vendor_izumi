@@ -16,7 +16,8 @@ from startup_audio import validate
 def build(root, font_path, audio, output):
     validate(audio)
     # Half-resolution textures keep the twelve-frame GPU footprint below 12 MiB.
-    # Android scales the animation to the panel; audio is stored without changes.
+    # Declare the panel-sized canvas; untrimmed frames draw at that size.
+    # Texture storage stays half-resolution; audio is stored without changes.
     artwork = Image.open(root / 'media/konata.png').convert('RGB')
     artwork = artwork.resize((360, 640), Image.Resampling.LANCZOS)
     veil = Image.new('RGBA', artwork.size)
@@ -37,7 +38,7 @@ def build(root, font_path, audio, output):
             archive.writestr(info, data)
         # 'p' allows immediate exit. Zero repetitions means loop until boot ends.
         # The native callback plays audio on iteration zero only.
-        write('desc.txt', b'360 640 12\np 0 0 part0\n')
+        write('desc.txt', b'720 1280 12\np 0 0 part0\n')
         write('part0/audio.wav', audio.read_bytes())
         for index in range(12):
             frame = background.copy()
