@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Project Izumi. SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="kasumi_rom_name_summary">Project Izumi</string>
+    <string name="kasumi_rom_version_summary">0.1 (bring-up)</string>
+    <string name="kasumi_codename_summary">Konata</string>
+    <string name="kasumi_founder">Based on</string>
+    <string name="kasumi_founder_summary">Project Kasumi · Project Materium · LineageOS · AOSP</string>
+    <string name="kasumi_tg_chat">Source code</string>
+    <string name="kasumi_tg_chat_summary">github.com/Project-Izumi</string>
+    <string name="kasumi_version">Izumi version</string>
+    <string name="kasumi_maintainer">Project Izumi</string>
+    <string name="kasumi_labs">Izumi customization</string>
+    <string name="kasumi_labs_desc">Colors, status bar and notification shade</string>
+</resources>
