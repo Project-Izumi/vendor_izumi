@@ -10,3 +10,6 @@ PRODUCT_VERSION_MAINTENANCE := 0
 PRODUCT_VERSION_CODENAME := Konata
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/izumi/overlay
 PRODUCT_PACKAGE_OVERLAYS += vendor/izumi/overlay
+
+# Replace the inherited gallery instead of packaging unused Kasumi artwork.
+PRODUCT_PACKAGES += IzumiWallpapers
