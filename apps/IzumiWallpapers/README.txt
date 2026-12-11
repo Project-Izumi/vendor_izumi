@@ -1,6 +1,1 @@
-Replaces the inherited Backgrounds package, using its LineageOS manifest and
-resource-only partner customization contract. WallpaperPicker2 discovers the
-wallpapers array and the matching drawable / drawable_small pair. No service,
-account, network dependency or additional launcher is introduced.
-Artwork provenance and rights: ../../media/ARTWORK-SOURCES.txt.
-The existing Android package name is preserved for system-package upgrades.
+Replaces the inherited Backgrounds package using the LineageOS resource-only partner customization contract. WallpaperPicker2 discovers the wallpapers array and the matching drawable/drawable_small pair. No service, account or network dependency is introduced. The 720x1280 Izumi homescreen art is also the system default. The supplied 250x250 Izumi head is used in the 250dp Settings About slot and as a compact SetupWizard logo. Artwork was supplied by the Project Izumi owner; rights are retained by their respective holders. The Android package identity is preserved for system-package upgrades.
