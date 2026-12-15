@@ -13,3 +13,6 @@ PRODUCT_PACKAGE_OVERLAYS += vendor/izumi/overlay
 
 # Replace the inherited gallery instead of packaging unused Kasumi artwork.
 PRODUCT_PACKAGES += IzumiWallpapers
+
+# Regular product apps. Android handles install consent for each source.
+PRODUCT_PACKAGES += FDroid IzumiAuroraStore
