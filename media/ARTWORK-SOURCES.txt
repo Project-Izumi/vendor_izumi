@@ -1,4 +1,4 @@
-default_wallpaper.png is a portrait crop of existing Lucky Star artwork:
+konata.png is the boot animation artwork. For the homescreen default see apps/IzumiWallpapers/ATTRIBUTION.md.
 https://wall.alphacoders.com/big.php?i=733940
 https://images.alphacoders.com/733/733940.png
 

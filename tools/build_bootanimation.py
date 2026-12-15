@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Izumi's interruptible animation from existing art and a PCM WAV.
+"""Build Izumi's interruptible animation from existing art.
 
 Requires Pillow. No generated character artwork; see media/ARTWORK-SOURCES.txt.
 """
@@ -10,14 +10,12 @@ from pathlib import Path
 import zipfile
 
 from PIL import Image, ImageDraw, ImageFont
-from startup_audio import validate
 
 
-def build(root, font_path, audio, output):
-    validate(audio)
+def build(root, font_path, output):
     # Half-resolution textures keep the twelve-frame GPU footprint below 12 MiB.
     # Declare the panel-sized canvas; untrimmed frames draw at that size.
-    # Texture storage stays half-resolution; audio is stored without changes.
+    # Texture storage stays half-resolution.
     artwork = Image.open(root / 'media/konata.png').convert('RGB')
     artwork = artwork.resize((360, 640), Image.Resampling.LANCZOS)
     veil = Image.new('RGBA', artwork.size)
@@ -37,9 +35,7 @@ def build(root, font_path, audio, output):
             info.external_attr = 0o100644 << 16
             archive.writestr(info, data)
         # 'p' allows immediate exit. Zero repetitions means loop until boot ends.
-        # The native callback plays audio on iteration zero only.
         write('desc.txt', b'720 1280 12\np 0 0 part0\n')
-        write('part0/audio.wav', audio.read_bytes())
         for index in range(12):
             frame = background.copy()
             painter = ImageDraw.Draw(frame)
@@ -58,7 +54,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--font', type=Path, required=True,
                         help='Android external/roboto-fonts/Roboto-Regular.ttf')
-    parser.add_argument('--audio', type=Path, default=root / 'media/startup.wav')
     parser.add_argument('--output', type=Path, default=root / 'media/bootanimation.zip')
     args = parser.parse_args()
-    build(root, args.font, args.audio, args.output)
+    build(root, args.font, args.output)

@@ -3,5 +3,10 @@
     <string name="app_name">Izumi Wallpapers</string>
     <string-array name="wallpapers" translatable="false">
         <item>konata_stars</item>
+        <item>konata_night</item>
+        <item>konata_friends</item>
     </string-array>
+    <!-- Allow the picker to sample the portrait instead of using cropped web previews. -->
+    <item type="drawable" name="konata_night_small">@drawable/konata_night</item>
+    <item type="drawable" name="konata_friends_small">@drawable/konata_friends</item>
 </resources>
