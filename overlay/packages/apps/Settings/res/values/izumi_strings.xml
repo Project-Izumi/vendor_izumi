@@ -2,7 +2,7 @@
 <!-- Copyright 2026 Project Izumi. SPDX-License-Identifier: Apache-2.0 -->
 <resources>
     <string name="kasumi_rom_name_summary">Project Izumi</string>
-    <string name="kasumi_rom_version_summary">0.1 (bring-up)</string>
+    <string name="kasumi_rom_version_summary">0.1</string>
     <string name="kasumi_codename_summary">Konata</string>
     <string name="kasumi_founder">Based on</string>
     <string name="kasumi_founder_summary">Project Kasumi · Project Materium · LineageOS · AOSP</string>
