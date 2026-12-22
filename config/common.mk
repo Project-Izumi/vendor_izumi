@@ -4,10 +4,8 @@
 TARGET_CUSTOM_BOOT_ANIMATION := vendor/izumi/media/bootanimation.zip
 
 # Izumi owns its version and OS resources; Kasumi remains the attributed base.
-PRODUCT_VERSION_MAJOR := 0
-PRODUCT_VERSION_MINOR := 1
-PRODUCT_VERSION_MAINTENANCE := 0
-PRODUCT_VERSION_CODENAME := Konata
+include vendor/izumi/config/version.mk
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += ro.izumi.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)$(if $(filter-out 0,$(PRODUCT_VERSION_MAINTENANCE)),.$(PRODUCT_VERSION_MAINTENANCE))
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/izumi/overlay
 PRODUCT_PACKAGE_OVERLAYS += vendor/izumi/overlay
 
