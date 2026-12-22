@@ -9,7 +9,11 @@ holders, separate from the software license. Included at the owner's request.
 
 Regenerate from the Android source root (Python 3 and Pillow required):
   python3 vendor/izumi/tools/build_bootanimation.py \
-    --font external/roboto-fonts/Roboto-Regular.ttf
+    --font /path/to/BILLO___.TTF
+
+The wordmark uses the uppercase glyphs of Billo Regular. The reference font
+has SHA-256 a8f6390cb217d710c716a939804116a139a0d219b79a3c445c4d8c476842eb3c.
+The ROM build copies the checked-in animation and does not require the font.
 
 The boot animation is silent. The WAV is retained as source material only.
 The twelve frames loop until Android signals boot completion.

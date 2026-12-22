@@ -21,11 +21,9 @@ def build(root, font_path, output):
     veil = Image.new('RGBA', artwork.size)
     draw = ImageDraw.Draw(veil)
     draw.rounded_rectangle((36, 42, 324, 170), radius=24, fill=(249, 249, 255, 245))
-    title = ImageFont.truetype(str(font_path), 46)
-    subtitle = ImageFont.truetype(str(font_path), 13)
-    draw.text((180, 64), 'Izumi', font=title, anchor='mt', fill='#4C5E96')
-    draw.text((180, 118), 'P R O J E C T   I Z U M I', font=subtitle,
-              anchor='mt', fill='#586FA8')
+    title = ImageFont.truetype(str(font_path), 40)
+    # The uppercase Billo glyphs carry the star details in the wordmark.
+    draw.text((178, 66), 'PROJECT IZUMI', font=title, anchor='mt', fill='#4C5E96')
     background = Image.alpha_composite(artwork.convert('RGBA'), veil).convert('RGB')
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_suffix('.tmp')
@@ -53,7 +51,7 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--font', type=Path, required=True,
-                        help='Android external/roboto-fonts/Roboto-Regular.ttf')
+                        help='Path to Billo Regular (BILLO___.TTF)')
     parser.add_argument('--output', type=Path, default=root / 'media/bootanimation.zip')
     args = parser.parse_args()
     build(root, args.font, args.output)
