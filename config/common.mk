@@ -14,3 +14,4 @@ PRODUCT_PACKAGES += IzumiWallpapers
 
 # Regular product apps. Android handles install consent for each source.
 PRODUCT_PACKAGES += FDroid IzumiAuroraStore
+PRODUCT_PACKAGES += additional_repos.json additional_repos.xml
