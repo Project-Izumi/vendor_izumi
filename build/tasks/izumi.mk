@@ -4,7 +4,7 @@ ifneq ($(filter izumi_%,$(TARGET_PRODUCT)),)
 ifeq ($(TARGET_PRODUCT)-$(LINEAGE_BUILDTYPE),izumi_ocean-OFFICIAL)
 .PHONY: izumi
 izumi: target-files-package sign_target_files_apks ota_from_target_files avbtool
-	@echo "Sign the Ocean target files with tools/ocean/sign.sh from the Izumi manifest."
+	@echo "Ocean target files are ready for sign_target_files_apks and ota_from_target_files. See the manifest OCEAN.md."
 else
 IZUMI_TARGET_PACKAGE := $(PRODUCT_OUT)/Izumi-$(LINEAGE_VERSION).zip
 .PHONY: izumi
